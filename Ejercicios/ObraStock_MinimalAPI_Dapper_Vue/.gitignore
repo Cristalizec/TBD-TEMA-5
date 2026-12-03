@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.angular/
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+*.db-shm
+*.db-wal
+bin/
+obj/
+.env

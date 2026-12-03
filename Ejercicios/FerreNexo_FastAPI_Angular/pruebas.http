@@ -1,0 +1,19 @@
+@base = http://localhost:8000
+ ### Estado
+ GET {{base}}/health
+ ### Listar
+ GET {{base}}/api/productos
+ ### Crear (SKU unico)
+ POST {{base}}/api/productos
+ Content-Type: application/json
+
+ {"sku":"TEST-001","nombre":"Producto de prueba","categoria":"Pruebas","precio":125.50,"stock":10}
+ ### Consultar por ID (sustituye 21 por el id retornado)
+ GET {{base}}/api/productos/21
+ ### Actualizar
+ PUT {{base}}/api/productos/21
+ Content-Type: application/json
+
+ {"sku":"TEST-001","nombre":"Producto actualizado","categoria":"Pruebas","precio":130,"stock":5}
+ ### Eliminar
+ DELETE {{base}}/api/productos/21

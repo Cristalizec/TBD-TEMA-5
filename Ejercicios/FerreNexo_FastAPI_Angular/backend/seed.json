@@ -1,0 +1,142 @@
+[
+  {
+    "sku": "FN-001",
+    "nombre": "Taladro percutor 650 W",
+    "categoria": "Herramientas",
+    "precio": 1299,
+    "stock": 14
+  },
+  {
+    "sku": "FN-002",
+    "nombre": "Martillo de uña 16 oz",
+    "categoria": "Herramientas",
+    "precio": 185,
+    "stock": 30
+  },
+  {
+    "sku": "FN-003",
+    "nombre": "Juego de desarmadores",
+    "categoria": "Herramientas",
+    "precio": 299,
+    "stock": 18
+  },
+  {
+    "sku": "FN-004",
+    "nombre": "Llave ajustable 10 pulgadas",
+    "categoria": "Herramientas",
+    "precio": 249,
+    "stock": 16
+  },
+  {
+    "sku": "FN-005",
+    "nombre": "Flexómetro 5 m",
+    "categoria": "Herramientas",
+    "precio": 119,
+    "stock": 24
+  },
+  {
+    "sku": "FN-006",
+    "nombre": "Pinza universal 8 pulgadas",
+    "categoria": "Herramientas",
+    "precio": 189,
+    "stock": 20
+  },
+  {
+    "sku": "FN-007",
+    "nombre": "Disco de corte 4 1/2 pulgadas",
+    "categoria": "Consumibles",
+    "precio": 45,
+    "stock": 40
+  },
+  {
+    "sku": "FN-008",
+    "nombre": "Broca para concreto 8 mm",
+    "categoria": "Consumibles",
+    "precio": 59,
+    "stock": 32
+  },
+  {
+    "sku": "FN-009",
+    "nombre": "Lija grano 120",
+    "categoria": "Consumibles",
+    "precio": 18,
+    "stock": 65
+  },
+  {
+    "sku": "FN-010",
+    "nombre": "Tornillos para madera 100 pzas",
+    "categoria": "Fijación",
+    "precio": 89,
+    "stock": 25
+  },
+  {
+    "sku": "FN-011",
+    "nombre": "Taquetes 1/4 pulgada 50 pzas",
+    "categoria": "Fijación",
+    "precio": 75,
+    "stock": 28
+  },
+  {
+    "sku": "FN-012",
+    "nombre": "Clavos 2 pulgadas 1 kg",
+    "categoria": "Fijación",
+    "precio": 62,
+    "stock": 9
+  },
+  {
+    "sku": "FN-013",
+    "nombre": "Cable THW calibre 12 por metro",
+    "categoria": "Electricidad",
+    "precio": 24,
+    "stock": 120
+  },
+  {
+    "sku": "FN-014",
+    "nombre": "Contacto dúplex",
+    "categoria": "Electricidad",
+    "precio": 79,
+    "stock": 21
+  },
+  {
+    "sku": "FN-015",
+    "nombre": "Interruptor sencillo",
+    "categoria": "Electricidad",
+    "precio": 65,
+    "stock": 8
+  },
+  {
+    "sku": "FN-016",
+    "nombre": "Foco LED 12 W",
+    "categoria": "Electricidad",
+    "precio": 65,
+    "stock": 0
+  },
+  {
+    "sku": "FN-017",
+    "nombre": "Cinta aislante 18 m",
+    "categoria": "Electricidad",
+    "precio": 35,
+    "stock": 46
+  },
+  {
+    "sku": "FN-018",
+    "nombre": "Tubo PVC 1/2 pulgada",
+    "categoria": "Plomería",
+    "precio": 89,
+    "stock": 14
+  },
+  {
+    "sku": "FN-019",
+    "nombre": "Válvula de esfera 1/2 pulgada",
+    "categoria": "Plomería",
+    "precio": 145,
+    "stock": 6
+  },
+  {
+    "sku": "FN-020",
+    "nombre": "Cinta PTFE",
+    "categoria": "Plomería",
+    "precio": 19,
+    "stock": 50
+  }
+]

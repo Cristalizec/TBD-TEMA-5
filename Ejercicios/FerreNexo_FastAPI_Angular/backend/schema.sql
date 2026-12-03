@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS productos (
+ id INTEGER PRIMARY KEY AUTOINCREMENT,
+ sku TEXT NOT NULL UNIQUE COLLATE NOCASE,
+ nombre TEXT NOT NULL CHECK(length(trim(nombre)) BETWEEN 1 AND 120),
+ categoria TEXT NOT NULL CHECK(length(trim(categoria)) BETWEEN 1 AND 60),
+ precio REAL NOT NULL CHECK(precio >= 0 AND precio <= 1000000),
+ stock INTEGER NOT NULL CHECK(stock >= 0 AND stock <= 1000000)
+ );
+ CREATE TABLE IF NOT EXISTS app_meta (clave TEXT PRIMARY KEY, valor TEXT NOT NULL);

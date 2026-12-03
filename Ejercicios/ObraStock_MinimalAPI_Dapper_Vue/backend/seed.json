@@ -1,0 +1,142 @@
+[
+  {
+    "sku": "OS-001",
+    "nombre": "Cemento gris 50 kg",
+    "categoria": "Construcción",
+    "precio": 255,
+    "stock": 40
+  },
+  {
+    "sku": "OS-002",
+    "nombre": "Mortero 50 kg",
+    "categoria": "Construcción",
+    "precio": 189,
+    "stock": 24
+  },
+  {
+    "sku": "OS-003",
+    "nombre": "Varilla 3/8 pulgada 12 m",
+    "categoria": "Construcción",
+    "precio": 165,
+    "stock": 60
+  },
+  {
+    "sku": "OS-004",
+    "nombre": "Alambre recocido 1 kg",
+    "categoria": "Construcción",
+    "precio": 48,
+    "stock": 15
+  },
+  {
+    "sku": "OS-005",
+    "nombre": "Block hueco 15 cm",
+    "categoria": "Construcción",
+    "precio": 21,
+    "stock": 110
+  },
+  {
+    "sku": "OS-006",
+    "nombre": "Pala cuadrada",
+    "categoria": "Herramientas",
+    "precio": 349,
+    "stock": 12
+  },
+  {
+    "sku": "OS-007",
+    "nombre": "Carretilla 5 ft³",
+    "categoria": "Herramientas",
+    "precio": 1690,
+    "stock": 5
+  },
+  {
+    "sku": "OS-008",
+    "nombre": "Nivel de burbuja 24 pulgadas",
+    "categoria": "Herramientas",
+    "precio": 299,
+    "stock": 11
+  },
+  {
+    "sku": "OS-009",
+    "nombre": "Cuchara de albañil 8 pulgadas",
+    "categoria": "Herramientas",
+    "precio": 159,
+    "stock": 20
+  },
+  {
+    "sku": "OS-010",
+    "nombre": "Espátula 4 pulgadas",
+    "categoria": "Herramientas",
+    "precio": 85,
+    "stock": 27
+  },
+  {
+    "sku": "OS-011",
+    "nombre": "Pintura vinílica blanca 4 L",
+    "categoria": "Acabados",
+    "precio": 489,
+    "stock": 14
+  },
+  {
+    "sku": "OS-012",
+    "nombre": "Rodillo 9 pulgadas",
+    "categoria": "Acabados",
+    "precio": 125,
+    "stock": 30
+  },
+  {
+    "sku": "OS-013",
+    "nombre": "Brocha 3 pulgadas",
+    "categoria": "Acabados",
+    "precio": 79,
+    "stock": 22
+  },
+  {
+    "sku": "OS-014",
+    "nombre": "Sellador acrílico 4 L",
+    "categoria": "Acabados",
+    "precio": 329,
+    "stock": 8
+  },
+  {
+    "sku": "OS-015",
+    "nombre": "Silicón transparente 280 ml",
+    "categoria": "Acabados",
+    "precio": 95,
+    "stock": 16
+  },
+  {
+    "sku": "OS-016",
+    "nombre": "Guantes de trabajo",
+    "categoria": "Seguridad",
+    "precio": 110,
+    "stock": 35
+  },
+  {
+    "sku": "OS-017",
+    "nombre": "Lentes de protección",
+    "categoria": "Seguridad",
+    "precio": 75,
+    "stock": 0
+  },
+  {
+    "sku": "OS-018",
+    "nombre": "Casco de seguridad",
+    "categoria": "Seguridad",
+    "precio": 199,
+    "stock": 12
+  },
+  {
+    "sku": "OS-019",
+    "nombre": "Mascarilla para polvo",
+    "categoria": "Seguridad",
+    "precio": 35,
+    "stock": 45
+  },
+  {
+    "sku": "OS-020",
+    "nombre": "Cinta de señalización 100 m",
+    "categoria": "Seguridad",
+    "precio": 129,
+    "stock": 7
+  }
+]
